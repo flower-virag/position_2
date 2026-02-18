@@ -1,0 +1,115 @@
+* {
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0px;
+}
+
+main {
+    max-width: 1000px;
+    width: 80%;
+    margin: auto;
+    background-color: bisque;
+    padding: 10px;
+}
+
+nav ul{
+    display: grid;
+    grid-template-columns: 100px 100px;
+    list-style-type: none;
+    gap: 3px;
+    padding: 0px;
+}
+
+nav ul li{
+    background-color: rgb(143, 127, 107);
+    text-align: center;
+    padding: 5px 10px;
+}
+
+nav{
+    background-color: rgb(124, 110, 90);
+}
+
+nav ul a{
+    text-decoration: none;
+    color: whitesmoke;
+}
+
+nav ul li:hover{
+    background-color: rgb(71, 61, 48);
+}
+
+header{
+    padding: 60px 0 0 0;
+}
+
+/* position */
+
+nav{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 10;
+}
+
+#elso{
+    border: 2px solid black;
+    padding: 10px;
+    position: relative;  /* amihez kepest akarom absoluttal elhelyezni az elemet, arra kell ráirni a position:relativet */
+}
+
+#elso span{
+    color: red;
+    font-weight: bold;
+    font-size: 20px;
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+}
+
+.kosar{
+    position: relative;
+    top: 0;
+    left: 10;
+    right: 0;
+    bottom: 0;
+}
+
+#szam{
+    position: absolute;
+    background-color: red;
+    color: white;
+    border: 1px solid red;
+    border-radius: 45%;
+    top: -10px;
+    padding: 2px 2px;
+}
+
+img{
+    width: 350px;
+}
+
+.card{
+    position: relative;
+    background-color: #fff;
+    padding: 0;
+    margin: 0;
+    max-width: 350px;
+    border-radius: 10px;
+    font-family: 'Outfit'Arial, Helvetica, sans-serif;
+}
+ 
+#ajanlat{
+    background-color: rgb(255, 0, 0);
+    color: white;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+ 
+.card h3{
+    text-align: center;
+}
